@@ -1,0 +1,6 @@
+,comparison,p,d,Loss reduction,% improvement
+0,Baseline vs. Random HC,,"-0.000, 0.152, 0.337","-0.000, 0.017, 0.034","39.024, 62.859, 63.415"
+1,Baseline vs. Deterioration HC,2.274e-11,-0.621,-0.109,7.32
+2,Baseline vs. Recovery HC,1.388e-03,0.481,0.047,60.98
+3,Baseline vs. Control AD,9.693e-01,0.116,0.012,41.46
+4,Control AD vs. Recovery HC,1.256e-03,0.438,0.035,63.41

@@ -1,0 +1,17 @@
+brainspace==0.2.1
+mat73==0.65
+matplotlib == 3.10.7
+neuroCombat==0.2.12
+neuroHarmonize==2.4.5
+nibabel == 5.4.2
+nilearn == 0.13.1
+numpy == 2.3.0
+pandas == 2.3.3
+pingouin==0.6.1
+scipy == 1.16.3
+seaborn == 0.13.2
+sklearn == 1.7.2
+statannotations==0.7.2
+statsmodels==0.14.6
+torch==2.9.0+cu130
+tqdm==4.67.1
