@@ -7,7 +7,8 @@ The repository provides a complete pipeline to replicate the results presented i
 The Jupyter Notebooks are numbered and must be executed **sequentially**.
 
 ## **Installation**
-First, install `torch` using the official documentation. Then, clone this repository and install all dependencies:
+First, install a `torch` version compatible with your GPU using the official documentation. We used 2.9.0+cu130. 
+Then, clone this repository and install all dependencies:
 
 ```bash
 git clone https://github.com/FacuRoffet99/paper-adni-diagnosis-recovery.git

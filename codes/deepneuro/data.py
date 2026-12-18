@@ -75,7 +75,7 @@ def read_raw_data_adni(data_root):
 	# Read files
 	timeseries, ids = [], []
 	ids = []
-	for i in os.listdir(data_root + 'tseries\\'):
+	for i in sorted(os.listdir(data_root + 'tseries\\')):
 		timeseries.append(scipy.io.loadmat(data_root + 'tseries\\' + i)['ts'])
 		ids.append(int(i.split('_')[0].split('-')[1][-4:]))
 	t = round(np.mean([s.shape[1] for s in timeseries])) - DISCARD_FIRST
